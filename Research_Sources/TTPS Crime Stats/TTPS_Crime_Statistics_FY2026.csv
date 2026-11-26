@@ -1,0 +1,545 @@
+TTPS Crime Statistics
+
+Year,Month,Division,Offence Code,Offence,Reported,Detected
+2026,January,Central,1,Murders,1,0
+2026,January,Central,10,"Rapes, Incest and Sexual Offences",13,1
+2026,January,Central,15,Serious Indecency,0,0
+2026,January,Central,16,Kidnapping,2,1
+2026,January,Central,16R,Kidnapping for Ransom,0,0
+2026,January,Central,21,Burglaries and Breakings,19,6
+2026,January,Central,22,Robberies,12,0
+2026,January,Central,30,Fraud Offences,6,0
+2026,January,Central,34,General Larceny,15,8
+2026,January,Central,34A,Larceny Motor Vehicles,15,2
+2026,January,Central,38,Larceny Dwelling House,0,0
+2026,January,Central,69,Narcotics,8,8
+2026,January,Central,69A,Other,2,1
+2026,January,Central,8,Woundings and Shootings,3,2
+2026,January,Central,85,Possession of Firearms and Ammunition,9,9
+2026,January,Eastern,1,Murders,2,0
+2026,January,Eastern,10,"Rapes, Incest and Sexual Offences",3,0
+2026,January,Eastern,15,Serious Indecency,0,0
+2026,January,Eastern,16,Kidnapping,0,0
+2026,January,Eastern,16R,Kidnapping for Ransom,0,0
+2026,January,Eastern,21,Burglaries and Breakings,7,3
+2026,January,Eastern,22,Robberies,8,3
+2026,January,Eastern,30,Fraud Offences,1,1
+2026,January,Eastern,34,General Larceny,0,0
+2026,January,Eastern,34A,Larceny Motor Vehicles,2,1
+2026,January,Eastern,38,Larceny Dwelling House,0,0
+2026,January,Eastern,69,Narcotics,2,2
+2026,January,Eastern,69A,Other,5,5
+2026,January,Eastern,8,Woundings and Shootings,3,1
+2026,January,Eastern,85,Possession of Firearms and Ammunition,15,15
+2026,January,North Eastern,1,Murders,6,0
+2026,January,North Eastern,10,"Rapes, Incest and Sexual Offences",5,0
+2026,January,North Eastern,15,Serious Indecency,1,0
+2026,January,North Eastern,16,Kidnapping,0,0
+2026,January,North Eastern,16R,Kidnapping for Ransom,0,0
+2026,January,North Eastern,21,Burglaries and Breakings,5,3
+2026,January,North Eastern,22,Robberies,7,1
+2026,January,North Eastern,30,Fraud Offences,2,0
+2026,January,North Eastern,34,General Larceny,10,3
+2026,January,North Eastern,34A,Larceny Motor Vehicles,5,0
+2026,January,North Eastern,38,Larceny Dwelling House,0,0
+2026,January,North Eastern,69,Narcotics,0,0
+2026,January,North Eastern,69A,Other,1,0
+2026,January,North Eastern,8,Woundings and Shootings,4,1
+2026,January,North Eastern,85,Possession of Firearms and Ammunition,1,1
+2026,January,Northern,1,Murders,9,4
+2026,January,Northern,10,"Rapes, Incest and Sexual Offences",2,0
+2026,January,Northern,15,Serious Indecency,0,0
+2026,January,Northern,16,Kidnapping,1,0
+2026,January,Northern,16R,Kidnapping for Ransom,0,0
+2026,January,Northern,21,Burglaries and Breakings,22,6
+2026,January,Northern,22,Robberies,26,2
+2026,January,Northern,30,Fraud Offences,6,0
+2026,January,Northern,34,General Larceny,30,4
+2026,January,Northern,34A,Larceny Motor Vehicles,32,0
+2026,January,Northern,38,Larceny Dwelling House,1,0
+2026,January,Northern,69,Narcotics,2,2
+2026,January,Northern,69A,Other,8,2
+2026,January,Northern,8,Woundings and Shootings,4,0
+2026,January,Northern,85,Possession of Firearms and Ammunition,6,6
+2026,January,Port of Spain,1,Murders,2,0
+2026,January,Port of Spain,10,"Rapes, Incest and Sexual Offences",9,0
+2026,January,Port of Spain,15,Serious Indecency,0,0
+2026,January,Port of Spain,16,Kidnapping,1,0
+2026,January,Port of Spain,16R,Kidnapping for Ransom,0,0
+2026,January,Port of Spain,21,Burglaries and Breakings,13,1
+2026,January,Port of Spain,22,Robberies,21,0
+2026,January,Port of Spain,30,Fraud Offences,11,1
+2026,January,Port of Spain,34,General Larceny,30,1
+2026,January,Port of Spain,34A,Larceny Motor Vehicles,6,0
+2026,January,Port of Spain,38,Larceny Dwelling House,1,0
+2026,January,Port of Spain,69,Narcotics,2,2
+2026,January,Port of Spain,69A,Other,5,1
+2026,January,Port of Spain,8,Woundings and Shootings,1,0
+2026,January,Port of Spain,85,Possession of Firearms and Ammunition,6,6
+2026,January,South Western,1,Murders,1,0
+2026,January,South Western,10,"Rapes, Incest and Sexual Offences",4,0
+2026,January,South Western,15,Serious Indecency,0,0
+2026,January,South Western,16,Kidnapping,0,0
+2026,January,South Western,16R,Kidnapping for Ransom,0,0
+2026,January,South Western,21,Burglaries and Breakings,6,3
+2026,January,South Western,22,Robberies,6,1
+2026,January,South Western,30,Fraud Offences,2,0
+2026,January,South Western,34,General Larceny,6,4
+2026,January,South Western,34A,Larceny Motor Vehicles,0,0
+2026,January,South Western,38,Larceny Dwelling House,0,0
+2026,January,South Western,69,Narcotics,5,5
+2026,January,South Western,69A,Other,2,1
+2026,January,South Western,8,Woundings and Shootings,2,0
+2026,January,South Western,85,Possession of Firearms and Ammunition,15,15
+2026,January,Southern,1,Murders,3,0
+2026,January,Southern,10,"Rapes, Incest and Sexual Offences",13,1
+2026,January,Southern,15,Serious Indecency,0,0
+2026,January,Southern,16,Kidnapping,2,2
+2026,January,Southern,16R,Kidnapping for Ransom,0,0
+2026,January,Southern,21,Burglaries and Breakings,14,2
+2026,January,Southern,22,Robberies,10,3
+2026,January,Southern,30,Fraud Offences,4,0
+2026,January,Southern,34,General Larceny,8,3
+2026,January,Southern,34A,Larceny Motor Vehicles,11,0
+2026,January,Southern,38,Larceny Dwelling House,0,0
+2026,January,Southern,69,Narcotics,10,10
+2026,January,Southern,69A,Other,3,3
+2026,January,Southern,8,Woundings and Shootings,4,1
+2026,January,Southern,85,Possession of Firearms and Ammunition,8,8
+2026,January,Tobago,1,Murders,1,1
+2026,January,Tobago,10,"Rapes, Incest and Sexual Offences",3,0
+2026,January,Tobago,15,Serious Indecency,0,0
+2026,January,Tobago,16,Kidnapping,0,0
+2026,January,Tobago,16R,Kidnapping for Ransom,0,0
+2026,January,Tobago,21,Burglaries and Breakings,14,4
+2026,January,Tobago,22,Robberies,2,0
+2026,January,Tobago,30,Fraud Offences,1,0
+2026,January,Tobago,34,General Larceny,7,1
+2026,January,Tobago,34A,Larceny Motor Vehicles,0,0
+2026,January,Tobago,38,Larceny Dwelling House,2,0
+2026,January,Tobago,69,Narcotics,1,1
+2026,January,Tobago,69A,Other,2,0
+2026,January,Tobago,8,Woundings and Shootings,1,1
+2026,January,Tobago,85,Possession of Firearms and Ammunition,1,1
+2026,January,Western,1,Murders,6,0
+2026,January,Western,10,"Rapes, Incest and Sexual Offences",8,3
+2026,January,Western,15,Serious Indecency,0,0
+2026,January,Western,16,Kidnapping,4,4
+2026,January,Western,16R,Kidnapping for Ransom,0,0
+2026,January,Western,21,Burglaries and Breakings,11,1
+2026,January,Western,22,Robberies,6,1
+2026,January,Western,30,Fraud Offences,5,1
+2026,January,Western,34,General Larceny,6,1
+2026,January,Western,34A,Larceny Motor Vehicles,3,0
+2026,January,Western,38,Larceny Dwelling House,0,0
+2026,January,Western,69,Narcotics,1,1
+2026,January,Western,69A,Other,6,1
+2026,January,Western,8,Woundings and Shootings,1,1
+2026,January,Western,85,Possession of Firearms and Ammunition,4,4
+2026,February,Central,1,Murders,4,1
+2026,February,Central,10,"Rapes, Incest and Sexual Offences",1,1
+2026,February,Central,15,Serious Indecency,0,0
+2026,February,Central,16,Kidnapping,1,0
+2026,February,Central,16R,Kidnapping for Ransom,0,0
+2026,February,Central,21,Burglaries and Breakings,21,8
+2026,February,Central,22,Robberies,20,5
+2026,February,Central,30,Fraud Offences,3,0
+2026,February,Central,34,General Larceny,14,5
+2026,February,Central,34A,Larceny Motor Vehicles,11,0
+2026,February,Central,38,Larceny Dwelling House,1,0
+2026,February,Central,69,Narcotics,2,2
+2026,February,Central,69A,Other,1,0
+2026,February,Central,8,Woundings and Shootings,3,0
+2026,February,Central,85,Possession of Firearms and Ammunition,7,7
+2026,February,Eastern,1,Murders,1,0
+2026,February,Eastern,10,"Rapes, Incest and Sexual Offences",0,0
+2026,February,Eastern,15,Serious Indecency,1,0
+2026,February,Eastern,16,Kidnapping,0,0
+2026,February,Eastern,16R,Kidnapping for Ransom,0,0
+2026,February,Eastern,21,Burglaries and Breakings,6,2
+2026,February,Eastern,22,Robberies,4,2
+2026,February,Eastern,30,Fraud Offences,1,0
+2026,February,Eastern,34,General Larceny,6,4
+2026,February,Eastern,34A,Larceny Motor Vehicles,0,0
+2026,February,Eastern,38,Larceny Dwelling House,0,0
+2026,February,Eastern,69,Narcotics,3,3
+2026,February,Eastern,69A,Other,2,0
+2026,February,Eastern,8,Woundings and Shootings,8,3
+2026,February,Eastern,85,Possession of Firearms and Ammunition,13,13
+2026,February,North Eastern,1,Murders,1,0
+2026,February,North Eastern,10,"Rapes, Incest and Sexual Offences",3,0
+2026,February,North Eastern,15,Serious Indecency,0,0
+2026,February,North Eastern,16,Kidnapping,1,0
+2026,February,North Eastern,16R,Kidnapping for Ransom,0,0
+2026,February,North Eastern,21,Burglaries and Breakings,2,0
+2026,February,North Eastern,22,Robberies,6,1
+2026,February,North Eastern,30,Fraud Offences,3,0
+2026,February,North Eastern,34,General Larceny,6,0
+2026,February,North Eastern,34A,Larceny Motor Vehicles,4,1
+2026,February,North Eastern,38,Larceny Dwelling House,0,0
+2026,February,North Eastern,69,Narcotics,1,1
+2026,February,North Eastern,69A,Other,4,3
+2026,February,North Eastern,8,Woundings and Shootings,5,4
+2026,February,North Eastern,85,Possession of Firearms and Ammunition,12,12
+2026,February,Northern,1,Murders,9,0
+2026,February,Northern,10,"Rapes, Incest and Sexual Offences",2,0
+2026,February,Northern,15,Serious Indecency,0,0
+2026,February,Northern,16,Kidnapping,0,0
+2026,February,Northern,16R,Kidnapping for Ransom,0,0
+2026,February,Northern,21,Burglaries and Breakings,32,1
+2026,February,Northern,22,Robberies,19,6
+2026,February,Northern,30,Fraud Offences,5,0
+2026,February,Northern,34,General Larceny,30,2
+2026,February,Northern,34A,Larceny Motor Vehicles,20,1
+2026,February,Northern,38,Larceny Dwelling House,0,0
+2026,February,Northern,69,Narcotics,1,1
+2026,February,Northern,69A,Other,13,8
+2026,February,Northern,8,Woundings and Shootings,14,1
+2026,February,Northern,85,Possession of Firearms and Ammunition,7,7
+2026,February,Port of Spain,1,Murders,5,0
+2026,February,Port of Spain,10,"Rapes, Incest and Sexual Offences",8,1
+2026,February,Port of Spain,15,Serious Indecency,0,0
+2026,February,Port of Spain,16,Kidnapping,2,0
+2026,February,Port of Spain,16R,Kidnapping for Ransom,0,0
+2026,February,Port of Spain,21,Burglaries and Breakings,5,1
+2026,February,Port of Spain,22,Robberies,25,0
+2026,February,Port of Spain,30,Fraud Offences,11,0
+2026,February,Port of Spain,34,General Larceny,35,1
+2026,February,Port of Spain,34A,Larceny Motor Vehicles,6,0
+2026,February,Port of Spain,38,Larceny Dwelling House,1,0
+2026,February,Port of Spain,69,Narcotics,0,0
+2026,February,Port of Spain,69A,Other,3,1
+2026,February,Port of Spain,8,Woundings and Shootings,3,0
+2026,February,Port of Spain,85,Possession of Firearms and Ammunition,1,1
+2026,February,South Western,1,Murders,2,0
+2026,February,South Western,10,"Rapes, Incest and Sexual Offences",7,0
+2026,February,South Western,15,Serious Indecency,0,0
+2026,February,South Western,16,Kidnapping,0,0
+2026,February,South Western,16R,Kidnapping for Ransom,0,0
+2026,February,South Western,21,Burglaries and Breakings,5,1
+2026,February,South Western,22,Robberies,9,1
+2026,February,South Western,30,Fraud Offences,2,0
+2026,February,South Western,34,General Larceny,3,0
+2026,February,South Western,34A,Larceny Motor Vehicles,7,0
+2026,February,South Western,38,Larceny Dwelling House,0,0
+2026,February,South Western,69,Narcotics,1,1
+2026,February,South Western,69A,Other,1,0
+2026,February,South Western,8,Woundings and Shootings,4,0
+2026,February,South Western,85,Possession of Firearms and Ammunition,4,4
+2026,February,Southern,1,Murders,3,0
+2026,February,Southern,10,"Rapes, Incest and Sexual Offences",6,0
+2026,February,Southern,15,Serious Indecency,0,0
+2026,February,Southern,16,Kidnapping,0,0
+2026,February,Southern,16R,Kidnapping for Ransom,0,0
+2026,February,Southern,21,Burglaries and Breakings,6,2
+2026,February,Southern,22,Robberies,17,3
+2026,February,Southern,30,Fraud Offences,3,0
+2026,February,Southern,34,General Larceny,11,7
+2026,February,Southern,34A,Larceny Motor Vehicles,7,0
+2026,February,Southern,38,Larceny Dwelling House,0,0
+2026,February,Southern,69,Narcotics,6,6
+2026,February,Southern,69A,Other,3,0
+2026,February,Southern,8,Woundings and Shootings,3,1
+2026,February,Southern,85,Possession of Firearms and Ammunition,5,5
+2026,February,Tobago,1,Murders,0,0
+2026,February,Tobago,10,"Rapes, Incest and Sexual Offences",4,0
+2026,February,Tobago,15,Serious Indecency,0,0
+2026,February,Tobago,16,Kidnapping,0,0
+2026,February,Tobago,16R,Kidnapping for Ransom,0,0
+2026,February,Tobago,21,Burglaries and Breakings,21,1
+2026,February,Tobago,22,Robberies,2,0
+2026,February,Tobago,30,Fraud Offences,0,0
+2026,February,Tobago,34,General Larceny,12,3
+2026,February,Tobago,34A,Larceny Motor Vehicles,0,0
+2026,February,Tobago,38,Larceny Dwelling House,1,0
+2026,February,Tobago,69,Narcotics,1,1
+2026,February,Tobago,69A,Other,3,1
+2026,February,Tobago,8,Woundings and Shootings,1,1
+2026,February,Tobago,85,Possession of Firearms and Ammunition,0,0
+2026,February,Western,1,Murders,5,0
+2026,February,Western,10,"Rapes, Incest and Sexual Offences",3,0
+2026,February,Western,15,Serious Indecency,0,0
+2026,February,Western,16,Kidnapping,1,0
+2026,February,Western,16R,Kidnapping for Ransom,0,0
+2026,February,Western,21,Burglaries and Breakings,10,4
+2026,February,Western,22,Robberies,5,0
+2026,February,Western,30,Fraud Offences,10,5
+2026,February,Western,34,General Larceny,11,0
+2026,February,Western,34A,Larceny Motor Vehicles,7,0
+2026,February,Western,38,Larceny Dwelling House,0,0
+2026,February,Western,69,Narcotics,2,2
+2026,February,Western,69A,Other,2,2
+2026,February,Western,8,Woundings and Shootings,3,0
+2026,February,Western,85,Possession of Firearms and Ammunition,6,6
+2026,March,Central,1,Murders,2,0
+2026,March,Central,10,"Rapes, Incest and Sexual Offences",5,0
+2026,March,Central,15,Serious Indecency,0,0
+2026,March,Central,16,Kidnapping,2,1
+2026,March,Central,16R,Kidnapping for Ransom,0,0
+2026,March,Central,21,Burglaries and Breakings,14,1
+2026,March,Central,22,Robberies,15,2
+2026,March,Central,30,Fraud Offences,7,4
+2026,March,Central,34,General Larceny,6,0
+2026,March,Central,34A,Larceny Motor Vehicles,8,0
+2026,March,Central,38,Larceny Dwelling House,1,0
+2026,March,Central,69,Narcotics,2,2
+2026,March,Central,69A,Other,8,4
+2026,March,Central,8,Woundings and Shootings,3,1
+2026,March,Central,85,Possession of Firearms and Ammunition,6,6
+2026,March,Eastern,1,Murders,4,0
+2026,March,Eastern,10,"Rapes, Incest and Sexual Offences",2,0
+2026,March,Eastern,15,Serious Indecency,0,0
+2026,March,Eastern,16,Kidnapping,0,0
+2026,March,Eastern,16R,Kidnapping for Ransom,0,0
+2026,March,Eastern,21,Burglaries and Breakings,7,3
+2026,March,Eastern,22,Robberies,4,4
+2026,March,Eastern,30,Fraud Offences,0,0
+2026,March,Eastern,34,General Larceny,5,2
+2026,March,Eastern,34A,Larceny Motor Vehicles,0,0
+2026,March,Eastern,38,Larceny Dwelling House,0,0
+2026,March,Eastern,69,Narcotics,2,2
+2026,March,Eastern,69A,Other,1,1
+2026,March,Eastern,8,Woundings and Shootings,0,0
+2026,March,Eastern,85,Possession of Firearms and Ammunition,9,9
+2026,March,North Eastern,1,Murders,2,0
+2026,March,North Eastern,10,"Rapes, Incest and Sexual Offences",2,2
+2026,March,North Eastern,15,Serious Indecency,0,0
+2026,March,North Eastern,16,Kidnapping,1,0
+2026,March,North Eastern,16R,Kidnapping for Ransom,0,0
+2026,March,North Eastern,21,Burglaries and Breakings,4,1
+2026,March,North Eastern,22,Robberies,9,0
+2026,March,North Eastern,30,Fraud Offences,3,0
+2026,March,North Eastern,34,General Larceny,14,1
+2026,March,North Eastern,34A,Larceny Motor Vehicles,5,0
+2026,March,North Eastern,38,Larceny Dwelling House,0,0
+2026,March,North Eastern,69,Narcotics,1,1
+2026,March,North Eastern,69A,Other,1,0
+2026,March,North Eastern,8,Woundings and Shootings,2,1
+2026,March,North Eastern,85,Possession of Firearms and Ammunition,7,7
+2026,March,Northern,1,Murders,3,0
+2026,March,Northern,10,"Rapes, Incest and Sexual Offences",3,0
+2026,March,Northern,15,Serious Indecency,0,0
+2026,March,Northern,16,Kidnapping,0,0
+2026,March,Northern,16R,Kidnapping for Ransom,0,0
+2026,March,Northern,21,Burglaries and Breakings,28,0
+2026,March,Northern,22,Robberies,27,2
+2026,March,Northern,30,Fraud Offences,11,0
+2026,March,Northern,34,General Larceny,38,2
+2026,March,Northern,34A,Larceny Motor Vehicles,15,0
+2026,March,Northern,38,Larceny Dwelling House,2,0
+2026,March,Northern,69,Narcotics,3,3
+2026,March,Northern,69A,Other,2,0
+2026,March,Northern,8,Woundings and Shootings,4,1
+2026,March,Northern,85,Possession of Firearms and Ammunition,15,15
+2026,March,Port of Spain,1,Murders,4,0
+2026,March,Port of Spain,10,"Rapes, Incest and Sexual Offences",0,0
+2026,March,Port of Spain,15,Serious Indecency,0,0
+2026,March,Port of Spain,16,Kidnapping,0,0
+2026,March,Port of Spain,16R,Kidnapping for Ransom,0,0
+2026,March,Port of Spain,21,Burglaries and Breakings,8,2
+2026,March,Port of Spain,22,Robberies,14,1
+2026,March,Port of Spain,30,Fraud Offences,8,3
+2026,March,Port of Spain,34,General Larceny,36,0
+2026,March,Port of Spain,34A,Larceny Motor Vehicles,5,0
+2026,March,Port of Spain,38,Larceny Dwelling House,0,0
+2026,March,Port of Spain,69,Narcotics,1,1
+2026,March,Port of Spain,69A,Other,10,3
+2026,March,Port of Spain,8,Woundings and Shootings,8,0
+2026,March,Port of Spain,85,Possession of Firearms and Ammunition,0,0
+2026,March,South Western,1,Murders,5,1
+2026,March,South Western,10,"Rapes, Incest and Sexual Offences",7,0
+2026,March,South Western,15,Serious Indecency,0,0
+2026,March,South Western,16,Kidnapping,0,0
+2026,March,South Western,16R,Kidnapping for Ransom,0,0
+2026,March,South Western,21,Burglaries and Breakings,13,5
+2026,March,South Western,22,Robberies,16,5
+2026,March,South Western,30,Fraud Offences,3,0
+2026,March,South Western,34,General Larceny,5,1
+2026,March,South Western,34A,Larceny Motor Vehicles,1,0
+2026,March,South Western,38,Larceny Dwelling House,0,0
+2026,March,South Western,69,Narcotics,8,8
+2026,March,South Western,69A,Other,2,1
+2026,March,South Western,8,Woundings and Shootings,7,4
+2026,March,South Western,85,Possession of Firearms and Ammunition,15,15
+2026,March,Southern,1,Murders,2,1
+2026,March,Southern,10,"Rapes, Incest and Sexual Offences",6,1
+2026,March,Southern,15,Serious Indecency,1,1
+2026,March,Southern,16,Kidnapping,2,2
+2026,March,Southern,16R,Kidnapping for Ransom,0,0
+2026,March,Southern,21,Burglaries and Breakings,7,3
+2026,March,Southern,22,Robberies,11,0
+2026,March,Southern,30,Fraud Offences,3,1
+2026,March,Southern,34,General Larceny,15,5
+2026,March,Southern,34A,Larceny Motor Vehicles,4,1
+2026,March,Southern,38,Larceny Dwelling House,0,0
+2026,March,Southern,69,Narcotics,4,4
+2026,March,Southern,69A,Other,4,3
+2026,March,Southern,8,Woundings and Shootings,3,0
+2026,March,Southern,85,Possession of Firearms and Ammunition,15,15
+2026,March,Tobago,1,Murders,2,0
+2026,March,Tobago,10,"Rapes, Incest and Sexual Offences",7,4
+2026,March,Tobago,15,Serious Indecency,0,0
+2026,March,Tobago,16,Kidnapping,2,1
+2026,March,Tobago,16R,Kidnapping for Ransom,0,0
+2026,March,Tobago,21,Burglaries and Breakings,15,1
+2026,March,Tobago,22,Robberies,3,0
+2026,March,Tobago,30,Fraud Offences,1,0
+2026,March,Tobago,34,General Larceny,13,0
+2026,March,Tobago,34A,Larceny Motor Vehicles,0,0
+2026,March,Tobago,38,Larceny Dwelling House,0,0
+2026,March,Tobago,69,Narcotics,3,3
+2026,March,Tobago,69A,Other,7,3
+2026,March,Tobago,8,Woundings and Shootings,3,0
+2026,March,Tobago,85,Possession of Firearms and Ammunition,0,0
+2026,March,Western,1,Murders,3,0
+2026,March,Western,10,"Rapes, Incest and Sexual Offences",0,0
+2026,March,Western,15,Serious Indecency,0,0
+2026,March,Western,16,Kidnapping,0,0
+2026,March,Western,16R,Kidnapping for Ransom,0,0
+2026,March,Western,21,Burglaries and Breakings,6,0
+2026,March,Western,22,Robberies,6,0
+2026,March,Western,30,Fraud Offences,1,0
+2026,March,Western,34,General Larceny,4,0
+2026,March,Western,34A,Larceny Motor Vehicles,4,0
+2026,March,Western,38,Larceny Dwelling House,0,0
+2026,March,Western,69,Narcotics,0,0
+2026,March,Western,69A,Other,1,0
+2026,March,Western,8,Woundings and Shootings,3,0
+2026,March,Western,85,Possession of Firearms and Ammunition,4,4
+2026,April,Central,1,Murders,1,0
+2026,April,Central,10,"Rapes, Incest and Sexual Offences",5,0
+2026,April,Central,15,Serious Indecency,0,0
+2026,April,Central,16,Kidnapping,0,0
+2026,April,Central,16R,Kidnapping for Ransom,0,0
+2026,April,Central,21,Burglaries and Breakings,10,3
+2026,April,Central,22,Robberies,14,3
+2026,April,Central,30,Fraud Offences,6,1
+2026,April,Central,34,General Larceny,15,6
+2026,April,Central,34A,Larceny Motor Vehicles,12,2
+2026,April,Central,38,Larceny Dwelling House,0,0
+2026,April,Central,69,Narcotics,4,4
+2026,April,Central,69A,Other,2,1
+2026,April,Central,8,Woundings and Shootings,3,0
+2026,April,Central,85,Possession of Firearms and Ammunition,7,7
+2026,April,Eastern,1,Murders,8,2
+2026,April,Eastern,10,"Rapes, Incest and Sexual Offences",0,0
+2026,April,Eastern,15,Serious Indecency,0,0
+2026,April,Eastern,16,Kidnapping,0,0
+2026,April,Eastern,16R,Kidnapping for Ransom,0,0
+2026,April,Eastern,21,Burglaries and Breakings,6,4
+2026,April,Eastern,22,Robberies,5,2
+2026,April,Eastern,30,Fraud Offences,0,0
+2026,April,Eastern,34,General Larceny,7,4
+2026,April,Eastern,34A,Larceny Motor Vehicles,2,0
+2026,April,Eastern,38,Larceny Dwelling House,0,0
+2026,April,Eastern,69,Narcotics,5,5
+2026,April,Eastern,69A,Other,6,3
+2026,April,Eastern,8,Woundings and Shootings,1,0
+2026,April,Eastern,85,Possession of Firearms and Ammunition,8,8
+2026,April,North Eastern,1,Murders,8,0
+2026,April,North Eastern,10,"Rapes, Incest and Sexual Offences",0,0
+2026,April,North Eastern,15,Serious Indecency,0,0
+2026,April,North Eastern,16,Kidnapping,0,0
+2026,April,North Eastern,16R,Kidnapping for Ransom,0,0
+2026,April,North Eastern,21,Burglaries and Breakings,5,2
+2026,April,North Eastern,22,Robberies,17,6
+2026,April,North Eastern,30,Fraud Offences,4,0
+2026,April,North Eastern,34,General Larceny,6,1
+2026,April,North Eastern,34A,Larceny Motor Vehicles,6,0
+2026,April,North Eastern,38,Larceny Dwelling House,1,1
+2026,April,North Eastern,69,Narcotics,0,0
+2026,April,North Eastern,69A,Other,2,2
+2026,April,North Eastern,8,Woundings and Shootings,5,1
+2026,April,North Eastern,85,Possession of Firearms and Ammunition,5,5
+2026,April,Northern,1,Murders,7,2
+2026,April,Northern,10,"Rapes, Incest and Sexual Offences",3,1
+2026,April,Northern,15,Serious Indecency,0,0
+2026,April,Northern,16,Kidnapping,1,1
+2026,April,Northern,16R,Kidnapping for Ransom,0,0
+2026,April,Northern,21,Burglaries and Breakings,15,2
+2026,April,Northern,22,Robberies,26,3
+2026,April,Northern,30,Fraud Offences,18,1
+2026,April,Northern,34,General Larceny,41,6
+2026,April,Northern,34A,Larceny Motor Vehicles,18,2
+2026,April,Northern,38,Larceny Dwelling House,2,0
+2026,April,Northern,69,Narcotics,6,6
+2026,April,Northern,69A,Other,11,4
+2026,April,Northern,8,Woundings and Shootings,7,2
+2026,April,Northern,85,Possession of Firearms and Ammunition,14,14
+2026,April,Port of Spain,1,Murders,3,0
+2026,April,Port of Spain,10,"Rapes, Incest and Sexual Offences",1,0
+2026,April,Port of Spain,15,Serious Indecency,0,0
+2026,April,Port of Spain,16,Kidnapping,0,0
+2026,April,Port of Spain,16R,Kidnapping for Ransom,0,0
+2026,April,Port of Spain,21,Burglaries and Breakings,17,0
+2026,April,Port of Spain,22,Robberies,17,5
+2026,April,Port of Spain,30,Fraud Offences,1,0
+2026,April,Port of Spain,34,General Larceny,30,1
+2026,April,Port of Spain,34A,Larceny Motor Vehicles,4,0
+2026,April,Port of Spain,38,Larceny Dwelling House,1,0
+2026,April,Port of Spain,69,Narcotics,0,0
+2026,April,Port of Spain,69A,Other,4,1
+2026,April,Port of Spain,8,Woundings and Shootings,3,0
+2026,April,Port of Spain,85,Possession of Firearms and Ammunition,2,2
+2026,April,South Western,1,Murders,0,0
+2026,April,South Western,10,"Rapes, Incest and Sexual Offences",7,0
+2026,April,South Western,15,Serious Indecency,0,0
+2026,April,South Western,16,Kidnapping,0,0
+2026,April,South Western,16R,Kidnapping for Ransom,0,0
+2026,April,South Western,21,Burglaries and Breakings,18,6
+2026,April,South Western,22,Robberies,14,7
+2026,April,South Western,30,Fraud Offences,4,0
+2026,April,South Western,34,General Larceny,2,0
+2026,April,South Western,34A,Larceny Motor Vehicles,2,1
+2026,April,South Western,38,Larceny Dwelling House,1,1
+2026,April,South Western,69,Narcotics,0,0
+2026,April,South Western,69A,Other,2,0
+2026,April,South Western,8,Woundings and Shootings,1,1
+2026,April,South Western,85,Possession of Firearms and Ammunition,11,11
+2026,April,Southern,1,Murders,3,1
+2026,April,Southern,10,"Rapes, Incest and Sexual Offences",36,29
+2026,April,Southern,15,Serious Indecency,0,0
+2026,April,Southern,16,Kidnapping,1,1
+2026,April,Southern,16R,Kidnapping for Ransom,0,0
+2026,April,Southern,21,Burglaries and Breakings,7,1
+2026,April,Southern,22,Robberies,7,5
+2026,April,Southern,30,Fraud Offences,3,0
+2026,April,Southern,34,General Larceny,8,0
+2026,April,Southern,34A,Larceny Motor Vehicles,0,0
+2026,April,Southern,38,Larceny Dwelling House,0,0
+2026,April,Southern,69,Narcotics,6,6
+2026,April,Southern,69A,Other,3,2
+2026,April,Southern,8,Woundings and Shootings,4,2
+2026,April,Southern,85,Possession of Firearms and Ammunition,25,25
+2026,April,Tobago,1,Murders,0,0
+2026,April,Tobago,10,"Rapes, Incest and Sexual Offences",8,1
+2026,April,Tobago,15,Serious Indecency,0,0
+2026,April,Tobago,16,Kidnapping,0,0
+2026,April,Tobago,16R,Kidnapping for Ransom,0,0
+2026,April,Tobago,21,Burglaries and Breakings,14,1
+2026,April,Tobago,22,Robberies,4,1
+2026,April,Tobago,30,Fraud Offences,1,0
+2026,April,Tobago,34,General Larceny,19,1
+2026,April,Tobago,34A,Larceny Motor Vehicles,1,0
+2026,April,Tobago,38,Larceny Dwelling House,0,0
+2026,April,Tobago,69,Narcotics,3,3
+2026,April,Tobago,69A,Other,3,1
+2026,April,Tobago,8,Woundings and Shootings,0,0
+2026,April,Tobago,85,Possession of Firearms and Ammunition,0,0
+2026,April,Western,1,Murders,2,0
+2026,April,Western,10,"Rapes, Incest and Sexual Offences",0,0
+2026,April,Western,15,Serious Indecency,0,0
+2026,April,Western,16,Kidnapping,0,0
+2026,April,Western,16R,Kidnapping for Ransom,0,0
+2026,April,Western,21,Burglaries and Breakings,9,0
+2026,April,Western,22,Robberies,9,1
+2026,April,Western,30,Fraud Offences,9,0
+2026,April,Western,34,General Larceny,15,2
+2026,April,Western,34A,Larceny Motor Vehicles,3,0
+2026,April,Western,38,Larceny Dwelling House,0,0
+2026,April,Western,69,Narcotics,1,1
+2026,April,Western,69A,Other,2,1
+2026,April,Western,8,Woundings and Shootings,1,0
+2026,April,Western,85,Possession of Firearms and Ammunition,1,1
+
+"Source: Trinidad and Tobago Police Service, Statistical Reports Collection"
